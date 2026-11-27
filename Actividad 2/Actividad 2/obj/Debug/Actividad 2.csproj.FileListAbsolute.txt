@@ -1,0 +1,14 @@
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\bin\Debug\Actividad 2.exe.config
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\bin\Debug\Actividad 2.exe
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\bin\Debug\Actividad 2.pdb
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad 2.csproj.AssemblyReference.cache
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.Saludo.resources
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.Menu.resources
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.Properties.Resources.resources
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad 2.csproj.GenerateResource.cache
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad 2.csproj.CoreCompileInputs.cache
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad 2.exe
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad 2.pdb
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.InformacionPersonal.resources
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.OperacionesBasicas.resources
+C:\Users\Huawei\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.Acceso.resources
